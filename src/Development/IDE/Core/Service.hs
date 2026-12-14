@@ -58,7 +58,7 @@ initialise mainRule lspEnv logger debouncer options vfs =
         (optShakeProfiling options)
         shakeOptions
           { shakeThreads = optThreads options
-          , shakeFiles   = fromMaybe "/dev/null" (optShakeFiles options)
+          , shakeFiles   = "/dev/null"
           } $ do
             addIdeGlobal $ GlobalIdeOptions options
             fileStoreRules vfs
